@@ -1,0 +1,9 @@
+[package]
+name = "findash"
+version = "0.1.0"
+edition = "2021"
+description = "Dashboard keuangan harian berbasis egui dengan data dummy"
+
+[dependencies]
+eframe = "0.37"
+egui_plot = "0.38"
